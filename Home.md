@@ -30,11 +30,16 @@ http://httpd.apache.org/docs/2.2/install.html
 
 https://docs.oracle.com/javase/7/docs/webnotes/install/
 
+
+Once you have accomplished the aforementioned requirements, download or clone the master SODMS package from our [github repository](https://github.com/gsi-upm/demo-smartopendata). Uncompress it and move it to the www directory of your apache server.
+
 6. SPARQL server supporting GEO-SPARQL operations (fuseki)
 
-This is a standalone, light-weight, bundle to publish information as geospatial data from the smart open data project. It is meant as a tool for rapid prototyping and deployment of a linked geo spatial data for the SOD project. This bundled means to work in a Linux system. 
+This is a standalone, light-weight, bundle to publish information as geospatial data from the smart open data project. It is meant as a tool for rapid prototyping and deployment of a linked geo spatial data for the SOD project. 
 
-Move to /fuseki directory and run the following command:  java -jar fuseki-server.jar --update --config=config.ttl /slovakia
+Move to /fuseki directory and run the following command:  
 
-Note: please consider install the fuseki server on the same server that you are installing your LAMP server and try to keep the port number 3030 for deploying it. If you are planning to install the SODMS app and fuseki server on different machines, please consider to check the configuration section. 
+         java -jar fuseki-server.jar --update --config=config.ttl /slovakia
+
+Note: please consider install the fuseki server on the same server in which you have installed your LAMP server and try to keep the port number 3030 for deploying it. If you are planning to install the SODMS app and fuseki server on different machines, please consider to check the configuration section. 
 
