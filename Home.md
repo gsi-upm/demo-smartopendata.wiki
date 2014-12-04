@@ -114,3 +114,8 @@ You can check the complete example [here](http://demos.gsi.dit.upm.es/smartopend
 Your data is ready to use. Now we need to apply a simple modification on the code core:
 
 **### App Configuration**
+
+2. The second step is to make a simple modification on the code core:
+
+a. Go to the www directory in which you have installed the SODMS app, browse for folder /src/js/, once you  are located it, please edit the mvvm.js file by applying the following  indications:  
+
