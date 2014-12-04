@@ -52,9 +52,9 @@ Now, you are ready for deploying the SODMS application on your server!. Try to a
 
 ## **Usage**
 
-Once you have deployed the SODMS app, you can use the different utilities provided by the SODMD app, among which stand out:
+Once you have deployed the SODMS app, you can use the different utilities provided by the SODMD app:
 
-1. Faceted browsing filtering capabilities: Users can use a filter option for showing in a map protected areas in slovakia according to different criteria such as:
+1. **Faceted browsing filtering capabilities**: Users can use a filter option for showing in a map protected areas in slovakia according to different criteria such as:
 
    a. Designation scheme
    b. Protection classification
