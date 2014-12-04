@@ -126,14 +126,19 @@ a. Look for the route method in order to add a new url route on the app. It allo
 Basically you need to define a resource for the url route, something like this :  "/sparql/slovakiaPolygonsDemo"
 
         this.get('#/sparql/slovakiaPolygonsDemo', function () {
-                     
-					// this method allows .... ruben.........
                     self.sparql = ko.observable(true);
-					// this method allows to control the results from the SPARQL query 
                     vm.getResultsfromSPARQL();
-					// Currently our SODMD app is supporting the i18n standard, users can configure the option for English or Spanish language
                     configuration.template.language = "English";
-					// Just a simple title for the app 
                     configuration.template.pageTitle = "SLOVAKia Demo";
                 });   
+b. Once you have defined the aforementioned method, you need to create the getResultsfromSPARQL() method by applying the following instructions:
 
+  a. Create a variable for defining the SPARQL query by using the PREFIX and operations that you consider needed for you query. It is according to the dataset that you have configured previously on the data configuration section. For instance:
+
+i.e 
+   
+       var polygonsfromSpain_query = 'PREFIX drf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> PREFIX j.0:     <http://inspire.jrc.ec.europa.eu/schemas/gn/3.0/> PREFIX j.1: <http://inspire.jrc.ec.europa.eu/schemas/ps/3.0/>    PREFIX j.2: <http://inspire.jrc.ec.europa.eu/schemas/base/3.2/> PREFIX j.3:   <http://www.opengis.net/ont/geosparql#> SELECT * WHERE { SERVICE <http://localhost:3030/slovakia/query> { ?res   j.3:hasGeometry ?fGeom . ?fGeom j.3:asWKT ?fWKT . ?res j.1:siteProtectionClassification ?spc  . ?res   j.1:LegalFoundationDate ?lfd .   ?res j.1:LegalFoundationDocument ?lfdoc .  ?res j.1:inspireId ?inspire . ?inspire   j.2:namespace ?namespace . ?inspire j.2:namespace ?localId . ?res j.1:siteDesignation ?siteDesignation .  ?  siteDesignation j.1:percentageUnderDesignation ?percentageUnderDesignation . ?siteDesignation j.1:designation ?  designation . ?siteDesignation j.1:designationScheme ?designationScheme . } } LIMIT 10';
+
+if you are not familiar with the SPARQL technologies and would like to create query from your dataset in a easy-conventional way, you can use the SPARQL editor utility explained in section usage. Try to create a query by following the indications provides from the SPARQL editor functions and copy the query on the variable used for defining the SPARQL query. 
+
+  b.  Once you have defined the SPARQL query, the next step is to use it for getting the results from the SPARQL URL endpoint that you have configured previously.  It is necessary to create a variable in which you involves the query and SPARQL URL endpoint, the defined query and the point of the exploration that you have defined for the dataset.
