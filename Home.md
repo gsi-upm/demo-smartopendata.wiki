@@ -69,3 +69,5 @@ Once you have deployed the SODMS app, you can use the different utilities provid
 Faceted browsing utility also provides a option for showing the geospatial data inside a table, users can apply filtering capabilities on results.
 
 2. **SPARQL query editor**: Users can use an  human-readable SPARQL editor for generating geo linked data representations and show them on maps. It is basically an editor in which users can customize SPARQL queries according to a defined set of geo spatial parameters. SPARQL editor is able to generate a SPARQL result from a predefined SPARQL URL endpoint.
+
+## **Configuration**
