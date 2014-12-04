@@ -209,3 +209,5 @@ You can check our provided mvvm.js file for following the structure for the crea
 You can check other interestings demo app created by using the aforementioned methods:
 
 http://demos.gsi.dit.upm.es/sefarad-new/restaurantes/build/index.php#/sparql/restaurantsDemo
+
+For more information contact us through: http://gsi.dit.upm.es
