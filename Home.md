@@ -43,3 +43,7 @@ Move to /fuseki directory and run the following command:
 
 Note: please consider install the fuseki server on the same server in which you have installed your LAMP server and try to keep the port number 3030 for deploying it. If you are planning to install the SODMS app and fuseki server on different machines, please consider to check the configuration section. 
 
+Now, you are ready for deploying the SODMS application on your server!, now try to access to the following address:
+
+           http:/$SERVER$/$directory_used_for_hosting_SODMS_app$/index.html#/sparql/slovakiaPolygonsDemo
+
