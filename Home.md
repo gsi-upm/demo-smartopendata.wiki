@@ -107,7 +107,7 @@ Once you have defined the aforementioned parameters it is neccesary to specify s
           ] ;
          .	  // please consider to keep this point at the last line of the link service data set definition. 
 
-
+You can check the complete example [here](http://demos.gsi.dit.upm.es/smartopendata/fuseki/conf/wiki/config.ttl)
 Your data is ready to use. Now we need to apply a simple modification on the code core:
 
 **### App Configuration**
