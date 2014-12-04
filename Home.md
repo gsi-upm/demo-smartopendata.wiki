@@ -117,5 +117,12 @@ Your data is ready to use. Now we need to apply a simple modification on the cod
 
 2. The second step is to make a simple modification on the code core:
 
-a. Go to the www directory in which you have installed the SODMS app, browse for folder /src/js/, once you  are located it, please edit the mvvm.js file by applying the following  indications:  
+Go to the www directory in which you have installed the SODMS app, browse for folder /src/js/, once you  are located it, please edit the mvvm.js file by applying the following  indications:  
 
+a. Look for the route method in order to add a new url route on the app. It allows users to define the url resource to be explored for end users, i.e: 
+
+     http://demos.gsi.dit.upm.es/smartopendata/index.html#/sparql/slovakiaPolygonsDemo
+
+Basically you need to define a resource for the url route, something like this : 
+
+        "/sparql/slovakiaPolygonsDemo"
