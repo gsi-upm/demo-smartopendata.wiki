@@ -57,7 +57,11 @@ Once you have deployed the SODMS app, you can use the different utilities provid
 1. **Faceted browsing filtering capabilities**: Users can use a filter option for showing in a map protected areas in slovakia according to different criteria such as:
 
    a. Designation scheme
+
    b. Protection classification
+
    c. Designation
+
    d. Site designation
+
    e. LocalId
