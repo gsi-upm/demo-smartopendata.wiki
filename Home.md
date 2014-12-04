@@ -71,3 +71,43 @@ Faceted browsing utility also provides a option for showing the geospatial data 
 2. **SPARQL query editor**: Users can use an  human-readable SPARQL editor for generating geo linked data representations and show them on maps. It is basically an editor in which users can customize SPARQL queries according to a defined set of geo spatial parameters. SPARQL editor is able to generate a SPARQL result from a predefined SPARQL URL endpoint.
 
 ## **Configuration**
+
+**### Data Configuration**
+
+If you are planning to deploy your own geo spatial data on our app it is possible, yes you can!. Please follow the following steps in order to reach it:
+
+1. The first step that you need to do, is to apply a set of special configuration on the fuseki server:
+
+a. Move to fuseki directory and edit the file named config.ttl, try to adapt a configuration for your geo spatial data source : RDF, n3 or ttl file. Consider to create a service definition by specifying one of them on the section fuseki:services
+   
+In order to show an example, we will assume the creation of a service named #service2
+
+      fuseki:services (
+                       <#service1>
+                       <#service2>
+                      ) .
+
+Once you have specified a service, it is neccesary to define some features:
+
+	<#service2> rdf:type fuseki:Service ;
+            fuseki:name                     "slovakia" ;   // it is the name of service, it is the point of the  exploration for the dataset
+            fuseki:serviceQuery             "query" ;      // type of provided service
+            fuseki:serviceReadGraphStore    "get" ;        // method to use to query the graph
+            fuseki:dataset                  <#slovakia> ;  // specify  a link service data set 
+
+Once you have defined the aforementioned parameters it is neccesary to specify some descriptions for the link service data set:
+
+     <#slovakia>    rdf:type ja:RDFDataset ;
+        rdfs:label "Slovakia" ;                                              //  it is just a label
+        ja:defaultGraph 
+          [ rdfs:label "Open Smart Data Demo" ;                              //  just another label
+            a ja:MemoryModel ;
+	    	        ja:graphName  <http://opensmart.gsi.dit.upm.es/osdata> ; //  name for a graph IRI
+             ja:content [ja:externalContent <file:Data/slovakia.rdf> ] ;      //  location of your semantic linked geo spatial data. 
+          ] ;
+         .	  // please consider to keep this point at the last line of the link service data set definition. 
+
+
+Your data is ready to use. Now we need to apply a simple modification on the code core:
+
+**### App Configuration**
