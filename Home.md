@@ -123,6 +123,17 @@ a. Look for the route method in order to add a new url route on the app. It allo
 
      http://demos.gsi.dit.upm.es/smartopendata/index.html#/sparql/slovakiaPolygonsDemo
 
-Basically you need to define a resource for the url route, something like this : 
+Basically you need to define a resource for the url route, something like this :  "/sparql/slovakiaPolygonsDemo"
 
-        "/sparql/slovakiaPolygonsDemo"
+        this.get('#/sparql/slovakiaPolygonsDemo', function () {
+                     
+					// this method allows .... ruben.........
+                    self.sparql = ko.observable(true);
+					// this method allows to control the results from the SPARQL query 
+                    vm.getResultsfromSPARQL();
+					// Currently our SODMD app is supporting the i18n standard, users can configure the option for English or Spanish language
+                    configuration.template.language = "English";
+					// Just a simple title for the app 
+                    configuration.template.pageTitle = "SLOVAKia Demo";
+                });   
+
