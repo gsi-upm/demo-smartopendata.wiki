@@ -3,3 +3,32 @@
 SmartOpenData map demo (SODMD) is a Linked geospatial data visualization tool based on the [SEFARAD](https://github.com/gsi-upm/Sefarad) tool, which enables users to manipulate and represent spatial data for the [SmartOpenData](http://www.smartopendata.eu) (SOD) European project. SODMD provides users a faceted browsing utility able to apply filtering capabilities from different geographical description resources. Furthermore, SODMD provides an utility  for creating and processing  human-readable SPARQL queries which can be used as geo linked data representations. Our default SODMD experiment uses data from [Slovak Environment Agency](http://www.sazp.sk/public/index/index.php?lang=en) (SEA). 
 
 We are using a dataset that contains 42770 RDF descriptions about protected parcels in Slovakia. SODMD is able to manipulate and represent different kind of geo-spatial data that  follows the OGC standard, in particular the [GEO-SPARQL](http://www.opengeospatial.org/standards/geosparql) standard.
+
+## **Installation Instructions**
+
+Before deploy the SODMS app, please make sure you meet the following requirements:
+
+We assume you are familiar with those technologies. However, we provides links that explain how install and configure them just in case if you are not familiar with those technologies.
+
+1. PHP
+
+http://php.net/manual/en/install.php
+
+2. Mongo DB
+
+http://docs.mongodb.org/manual/installation/
+
+3. Grunt
+
+http://gruntjs.com/installing-grunt
+
+4. Apache server
+
+http://httpd.apache.org/docs/2.2/install.html
+
+5. Java JDK
+
+https://docs.oracle.com/javase/7/docs/webnotes/install/
+
+
+
