@@ -54,7 +54,7 @@ Now, you are ready for deploying the SODMS application on your server!. Try to a
 
 Once you have deployed the SODMS app, you can use the different utilities provided by the SODMD app:
 
-1. **Faceted browsing filtering capabilities**: Users can use a filter option for showing in a map protected areas in slovakia according to different criteria such as:
+1. **Faceted browsing filtering capabilities**: It is possible to use a filter option for showing protected areas in slovakia according to different criteria such as:
 
    a. Designation scheme
 
@@ -65,3 +65,7 @@ Once you have deployed the SODMS app, you can use the different utilities provid
    d. Site designation
 
    e. LocalId
+
+Faceted browsing utility also provides a option for showing the geospatial data inside a table, users can apply filtering capabilities on results.
+
+2. **SPARQL query editor**: Users can use an  human-readable SPARQL editor for generating geo linked data representations and show them on maps. It is basically an editor in which users can customize SPARQL queries according to a defined set of geo spatial parameters. SPARQL editor is able to generate a SPARQL result from a predefined SPARQL URL endpoint.
