@@ -1,3 +1,5 @@
+![Logo](http://demos.gsi.dit.upm.es/smartopendata/img/github.png)
+
 ## **Introduction**
 
 SmartOpenData map demo (SODMD) is a Linked geospatial data visualization tool based on the [SEFARAD](https://github.com/gsi-upm/Sefarad) tool, which enables users to manipulate and represent spatial data for the [SmartOpenData](http://www.smartopendata.eu) (SOD) European project. SODMD provides users a faceted browsing utility able to apply filtering capabilities from different geographical description resources. Furthermore, SODMD provides an utility  for creating and processing  human-readable SPARQL queries which can be used as geo linked data representations. Our default SODMD experiment uses data from [Slovak Environment Agency](http://www.sazp.sk/public/index/index.php?lang=en) (SEA). 
@@ -41,9 +43,21 @@ Move to /fuseki directory and run the following command:
 
          java -jar fuseki-server.jar --update --config=config.ttl /slovakia
 
-Note: please consider install the fuseki server on the same server in which you have installed your LAMP server and try to keep the port number 3030 for deploying it. If you are planning to install the SODMS app and fuseki server on different machines, please consider to check the configuration section. 
+Note: Please consider install the fuseki server on the same server in which you have installed your LAMP server and try to keep the port number 3030 for deploying it. If you are planning to install the SODMS app and fuseki server on different machines, please consider to check the configuration section. 
 
-Now, you are ready for deploying the SODMS application on your server!, now try to access to the following address:
+Now, you are ready for deploying the SODMS application on your server!. Try to access to the following address:
 
            http:/$SERVER$/$directory_used_for_hosting_SODMS_app$/index.html#/sparql/slovakiaPolygonsDemo
 
+
+## **Usage**
+
+Once you have deployed the SODMS app, you can use the different utilities provided by the SODMD app, among which stand out:
+
+1. Faceted browsing filtering capabilities: Users can use a filter option for showing in a map protected areas in slovakia according to different criteria such as:
+
+   a. Designation scheme
+   b. Protection classification
+   c. Designation
+   d. Site designation
+   e. LocalId
