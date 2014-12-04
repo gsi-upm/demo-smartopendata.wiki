@@ -78,7 +78,9 @@ If you are planning to deploy your own geo spatial data on our app it is possibl
 
 1. The first step that you need to do, is to apply a set of special configuration on the fuseki server:
 
-a. Move to fuseki directory and edit the file named config.ttl, try to adapt a configuration for your geo spatial data source : RDF, n3 or ttl file. Consider to create a service definition by specifying one of them on the section fuseki:services
+a. Move to fuseki directory and edit the file named config.ttl.
+
+b. Consider to create a service definition by specifying one of them on the section fuseki:services. Try to adapt a configuration for your geo spatial data source : RDF, n3 or ttl file. 
    
 In order to show an example, we will assume the creation of a service named #service2
 
@@ -87,7 +89,7 @@ In order to show an example, we will assume the creation of a service named #ser
                        <#service2>
                       ) .
 
-Once you have specified a service, it is neccesary to define some features:
+c. Once you have specified a service, it is neccesary to define some features:
 
 	<#service2> rdf:type fuseki:Service ;
             fuseki:name                     "slovakia" ;   // it is the name of service, it is the point of the  exploration for the dataset
@@ -95,7 +97,7 @@ Once you have specified a service, it is neccesary to define some features:
             fuseki:serviceReadGraphStore    "get" ;        // method to use to query the graph
             fuseki:dataset                  <#slovakia> ;  // specify  a link service data set 
 
-Once you have defined the aforementioned parameters it is neccesary to specify some descriptions for the link service data set:
+d. Once you have defined the aforementioned parameters it is neccesary to specify some descriptions for the link service data set:
 
      <#slovakia>    rdf:type ja:RDFDataset ;
         rdfs:label "Slovakia" ;                                              //  it is just a label
@@ -108,6 +110,7 @@ Once you have defined the aforementioned parameters it is neccesary to specify s
          .	  // please consider to keep this point at the last line of the link service data set definition. 
 
 You can check the complete example [here](http://demos.gsi.dit.upm.es/smartopendata/fuseki/conf/wiki/config.ttl)
+
 Your data is ready to use. Now we need to apply a simple modification on the code core:
 
 **### App Configuration**
