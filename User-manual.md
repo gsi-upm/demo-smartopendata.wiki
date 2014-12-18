@@ -10,5 +10,5 @@ Faceted browsing capabilities can be applied by using an accordion layout elemen
 
 This feature allows users to use an human-readable SPARQL editor for generating geo linked data queries. It is basically an editor in which users can customize SPARQL queries according to a defined set of geo spatial parameters. This service provides a simple syntax highlighted text area, bundled with features such as auto completion, and the option to query SPARQL endpoints. Thus, a non-advanced user can edit his own query with the assistance of the application. Figure 2 shows the SPARQL editor. 
  
-![](demos.gsi.dit.upm.es/smartopendata/img/SPARQLEditor.png)
+![](http://demos.gsi.dit.upm.es/smartopendata/img/SPARQLEditor.png)
 
