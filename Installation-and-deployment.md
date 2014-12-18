@@ -2,9 +2,14 @@ This section explains how users can install, configure and deploy the SSODMD. Be
 
 ![](http://demos.gsi.dit.upm.es/smartopendata/img/table1.png)
 
-
 After requirements have been accomplished, please download or clone the SSODMD package from our github repository (https://github.com/gsi-upm/demo-smartopendata/). Uncompress and move it into a folder of the www directory of your apache server.
 
-In order to support semantic capabilities on the geospatial data, it is necessary to use a SPARQL server supporting GEO-SPARQL standard . We will consider to use the fuseki tool.  We have a provided a customized SSODMD  version for the SmartOpenData project. This version includes a standalone, light-weight, bundle to publish information as geospatial data. It is meant as a tool for rapid prototyping and deployment of a linked geo spatial data for the SmartOpenData project. 
+In order to support semantic capabilities on the Geospatial data, it is necessary to use a SPARQL server supporting GEO-SPARQL standard . We will consider to use the fuseki tool.  We have a provided a customized SSODMD  version for the SmartOpenData project. This version includes a standalone, light-weight, bundle to publish information as Geospatial data. It is meant as a tool for rapid prototyping and deployment of a linked geo spatial data for the SmartOpenData project. 
+
+Next step is to move to "fuseki" directory and run the following command:
+
+%shell%>       java -jar fuseki-server.jar --update --config=config.ttl /slovakia
+
+Note: Please consider to install the fuseki server on the same server in which you have installed your LAMP server  and try to keep the port number 3030 for deploying it. If you are planning to install the linked data visualization tool and fuseki server on different machines, please consider to check the developer configuration section.
 
 
