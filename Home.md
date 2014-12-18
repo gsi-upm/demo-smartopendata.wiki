@@ -8,5 +8,12 @@ We are using a dataset that contains 42770 RDF descriptions about protected parc
 
 ## **Installation Instructions**
 
+https://github.com/gsi-upm/demo-smartopendata/wiki/Installation-and-deployment
+
+
+## **User manual**
+
+
+## **Developer Guide**
 
 For more information contact us through: http://gsi.dit.upm.es
