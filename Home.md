@@ -13,7 +13,10 @@ https://github.com/gsi-upm/demo-smartopendata/wiki/Installation-and-deployment
 
 ## **User Manual**
 
+https://github.com/gsi-upm/demo-smartopendata/wiki/User-manual
 
 ## **Developer Guide**
+
+https://github.com/gsi-upm/demo-smartopendata/wiki/Developer-guide
 
 For more information contact us through: http://gsi.dit.upm.es
