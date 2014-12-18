@@ -22,7 +22,7 @@ For deploying the SSODMD, please  access to the following address:
 
 __________________________________________________________________________________________________________________
                                       
-                http:/$SERVER$/$directory_used_for_hosting_SSODMD_app$/index.html#/sparql/slovakiaPolygonsDemo
+    http:/$SERVER$/$directory_used_for_hosting_SSODMD_app$/index.html#/sparql/slovakiaPolygonsDemo
 _________________________________________________________________________________________________________________
 where: 
 
@@ -36,7 +36,7 @@ By assuming that you installed apache and fuseki on localhost and you have used 
 
 __________________________________________________________________________________________________________________
       
-                        http:/localhost/smartodata/index.html#/sparql/slovakiaPolygonsDemo
+          http:/localhost/smartodata/index.html#/sparql/slovakiaPolygonsDemo
 _________________________________________________________________________________________________________________
 
 Now, you should be on the webpage shown on the figure 1.
