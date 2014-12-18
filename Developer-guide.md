@@ -57,7 +57,8 @@ Save the changes on config.ttl file. The data is ready to use. Now, some modific
 
 This section explains how developers can visualize the geo linked data resources  previously configured. In order to reach it,  some code modifications are needed.  After to move to "/src/js " folder  and edit the mvvm.js  file, please consider to apply the following set of indications:
 
-	Look for the route method and specific a new resource for the url route of your data. This procedure allows users to define the url resource to be explored for end-users. Basically, it is a process in which a resource is defined for a url route, that is, a url point access. It can be a resource something like this: "/sparql/slovakiaPolygonsDemo". Please consider to create a get method that involves the resource and other options configurations. Listing 4 shows an example about it.   
+
+1.	Look for the route method and specific a new resource for the url route of your data. This procedure allows users to define the url resource to be explored for end-users. Basically, it is a process in which a resource is defined for a url route, that is, a url point access. It can be a resource something like this: "/sparql/slovakiaPolygonsDemo". Please consider to create a get method that involves the resource and other options configurations. Listing 4 shows an example about it.   
 
 ________________________________________________________________________________________________
                                       
@@ -67,15 +68,15 @@ ________________________________________________________________________________
                 configuration.template.language = "English";
                 configuration.template.pageTitle = "SLOVAKIAN Demo";               
                }); 
-
-_________________________________________________________________________________________________________________
+_______________________________________________________________________________________________
 
 Listing 4: Dataset service configuration
 
 
-	After to create the aforementioned get method, the next step is to define the getResultsfromSPARQL() method by applying the following instructions:
-	Creates a variable for defining the SPARQL query to be involved in the geo spatial data representation. Include the prefix and operations that you consider needed for the query. Listing 5 shows an example of a SPARQL query defined on a variable named " polygonsfromSpain_query "
+2.	After to create the aforementioned get method, the next step is to define the getResultsfromSPARQL() method by applying the following instructions:  
 
+
+3.	Creates a variable for defining the SPARQL query to be involved in the geo spatial data representation. Include the prefix and operations that you consider needed for the query. Listing 5.15 shows an example of a SPARQL query defined on a variable named " polygonsfromSpain_query "   
 
 ________________________________________________________________________________________________
                                       
@@ -84,15 +85,24 @@ ________________________________________________________________________________
                 vm.getResultsfromSPARQL();
                 configuration.template.language = "English";
                 configuration.template.pageTitle = "SLOVAKIAN Demo";               
-               }); _________________________________________________________________________________________________________________
+               }); 
+_______________________________________________________________________________________________
 
 Listing 5: geospatial SPARQL query
 
+4.	If you are not familiar with the SPARQL technologies and would you like to create queries in a easy-conventional way, you can use the SPARQL editor utility explained in section usage. Try to create a query by following the indications provides from the SPARQL editor functions and copy and paste the query on the variable used for defining the SPARQL query.
 
-	If you are not familiar with the SPARQL technologies and would you like to create queries in a easy-conventional way, you can use the SPARQL editor utility explained in section usage. Try to create a query by following the indications provides from the SPARQL editor functions and copy and paste the query on the variable used for defining the SPARQL query.
+5.	Once the SPARQL query has been defined, the  next step is to get the results  from  the previously configured  SPARQL URL endpoint. In order to do that, it is necessary  to  create a variable which involves the SPARQL query, SPARQL URL endpoint, as well as the defined exploration point of the dataset. Listing 6 shows an example how to get results from a SPARQL query.
 
-	Once the SPARQL query has been defined, the  next step is to get the results  from  the previously configured  SPARQL URL endpoint. In order to do that, it is necessary  to  create a variable which involves the SPARQL query, SPARQL URL endpoint, as well as the defined exploration point of the dataset. Listing 5.16 shows an example how to get results from a SPARQL query.
+____________________________________________________________________
+                                      
+     this.get('#/sparql/slovakiaPolygonsDemo', function () {
+                self.sparql = ko.observable(true);                	    
+                vm.getResultsfromSPARQL();
+                configuration.template.language = "English";
+                configuration.template.pageTitle = "SLOVAKIAN Demo";               
+               }); 
+_______________________________________________________________________________________________
 
 
-
-Listing 6: geospatial SPARQL query
+	
