@@ -12,6 +12,16 @@ Next step is to move to "fuseki" directory and run the following command:
 
 Note: Please consider to install the fuseki server on the same server in which you have installed your LAMP server  and try to keep the port number 3030 for deploying it. If you are planning to install the linked data visualization tool and fuseki server on different machines, please consider to check the developer configuration section.
 
-For deploying the SEFARAD tool, please  access to the following address:
+For deploying the SSODMD, please  access to the following address:
 
 ![](http://demos.gsi.dit.upm.es/smartopendata/img/2.png)
+
+where: 
+
+1.	$SERVER$  corresponds to server in which you have installed the apache and fuseki tool
+
+2.	$directory_used_for_hosting_SSODMD_app$  corresponds to www used on the apache server for deploy the application._
+
+3.	$index.html#/sparql/slovakiaPolygonsDemo$  default used resource value for the SSODMD app
+
+
