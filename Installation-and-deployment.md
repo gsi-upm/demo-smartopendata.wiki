@@ -43,4 +43,4 @@ Now, you should be on the webpage shown on the figure 1.
 
 ![](http://demos.gsi.dit.upm.es/smartopendata/img/screenapp.png)
 
-Figure 2. An overview of SSODMD
+                 Figure 2. An overview of SSODMD
