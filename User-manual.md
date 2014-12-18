@@ -12,3 +12,9 @@ This feature allows users to use an human-readable SPARQL editor for generating 
  
 ![](http://demos.gsi.dit.upm.es/smartopendata/img/SPARQLEditor.png)
 
+Figure 1. SPARQL editor
+
+
+Just for explaining how users can use this features,  we will assume the case in which a user needs to visualize an specific query for showing all the nationals parks located on Slovakia and whose designationScheme is "ICUN".  
+
+The first step to make it, is to select and choose the properties to be involved on the query. There is a combo utility which load different properties and parameters from the Slovakian dataset. Thus, users can combine different options for creating and generating SPARQL queries. In this case, the SPARQL editor process the parameters specified by users and execute an operation for generating a template for  the SPARQL query. That is, to include the name spaces and  the needed SPARQL operations. Figure 2 shows the query generated for the aforementioned case. The generated SPARQL query can be used and downloaded in different formats and representations. As we can see, this function enable users to generate and customize geospatial queries in easy and contextual way even if users are not skilled about SPARQL language. Thus, it is possible to use the generated queries for included them as a part of the visualization process . This process will be explained in the developer section.
