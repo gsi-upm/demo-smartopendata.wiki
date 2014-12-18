@@ -11,7 +11,7 @@ Next step is to move to "fuseki" directory and run the following command:
 
 __________________________________________________________________________________________________________________
       
-                        java -jar fuseki-server.jar --update --config=config.ttl /slovakia
+     java -jar fuseki-server.jar --update --config=config.ttl /slovakia
 _________________________________________________________________________________________________________________
 
 
