@@ -8,14 +8,22 @@ In order to support semantic capabilities on the Geospatial data, it is necessar
 
 Next step is to move to "fuseki" directory and run the following command:
 
-![](http://demos.gsi.dit.upm.es/smartopendata/img/1.png)
+
+__________________________________________________________________________________________________________________
+      
+                        java -jar fuseki-server.jar --update --config=config.ttl /slovakia
+_________________________________________________________________________________________________________________
+
 
 Note: Please consider to install the fuseki server on the same server in which you have installed your LAMP server  and try to keep the port number 3030 for deploying it. If you are planning to install the linked data visualization tool and fuseki server on different machines, please consider to check the developer configuration section.
 
 For deploying the SSODMD, please  access to the following address:
 
-![](http://demos.gsi.dit.upm.es/smartopendata/img/2.png)
 
+__________________________________________________________________________________________________________________
+                                      
+                http:/$SERVER$/$directory_used_for_hosting_SSODMD_app$/index.html#/sparql/slovakiaPolygonsDemo
+_________________________________________________________________________________________________________________
 where: 
 
 1.	**$SERVER$**  corresponds to server in which you have installed the apache and fuseki tool
@@ -24,4 +32,15 @@ where:
 
 3.	**$index.html#/sparql/slovakiaPolygonsDemo$**  default used resource value for the SSODMD app
 
+By assuming that you installed apache and fuseki on localhost and you have used a www directory named smartodata, your link access would looks like:
 
+__________________________________________________________________________________________________________________
+      
+                        http:/localhost/smartodata/index.html#/sparql/slovakiaPolygonsDemo
+_________________________________________________________________________________________________________________
+
+Now, you should be on the webpage shown on the figure 1.
+
+![](http://demos.gsi.dit.upm.es/smartopendata/img/screenapp.png)
+
+Figure 2. An overview of SSODMD
