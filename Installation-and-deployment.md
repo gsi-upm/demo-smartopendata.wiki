@@ -18,10 +18,10 @@ For deploying the SSODMD, please  access to the following address:
 
 where: 
 
-1.	$SERVER$  corresponds to server in which you have installed the apache and fuseki tool
+1.	**$SERVER$**  corresponds to server in which you have installed the apache and fuseki tool
 
-2.	$directory_used_for_hosting_SSODMD_app$  corresponds to www used on the apache server for deploy the application._
+2.	**$directory_used_for_hosting_SSODMD_app$**  corresponds to www used on the apache server for deploy the application.
 
-3.	$index.html#/sparql/slovakiaPolygonsDemo$  default used resource value for the SSODMD app
+3.	**$index.html#/sparql/slovakiaPolygonsDemo$**  default used resource value for the SSODMD app
 
 
