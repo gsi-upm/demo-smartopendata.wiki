@@ -1,4 +1,4 @@
-This section offers an description about how developers can use the SSODMD for adapting geo linked data visualization features on geographical information and how they can use the framework for the inclusion of new plugin functions. This section offers a guide about how to deploy geo spatial data or create plugins from the framework. Please consider follow the following steps if you are trying to use some of the aforementioned features:
+# This section offers an description about how developers can use the SSODMD for adapting geo linked data visualization features on geographical information and how they can use the framework for the inclusion of new plugin functions. This section offers a guide about how to deploy geo spatial data or create plugins from the framework. Please consider follow the following steps if you are trying to use some of the aforementioned features:
 
 # Customizing Geo Linked Data Resources.
 
