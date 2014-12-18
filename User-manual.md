@@ -1,0 +1,7 @@
+Once the SODMD has been deployed, it is possible to use different functions from this tool, among those:  
+
+## Faceted browsing filtering capabilities
+
+Faceted browser utility offers users an interesting and useful feature for applying multiple filtering options on geo spatial data. Thus, they can explore  the geo spatial data with a high level description of classes and properties. This feature able users to choose the facets and properties that they need to show on a map.  Thus, users can visualize nature reserves, natural monuments and site of community importance  for protected areas in Slovakia.
+
+Faceted browsing capabilities can be applied by using an accordion layout element, which offers a set of linked tag cloud widgets related to the geo spatial data properties. Filter option is activated just by doing click on some of them. When user makes click on a facet, it is immediately  activated and changes are showed on the map. One important feature of this function is the ability to apply filtering options on properties previously filtered. Thus, when a user apply a filtering option on a property, it is possible to continue applying filtering capabilities on properties by keeping the "restrictions" and relations between them.  Every time that a filtering capability is applied, it is showed on the map. Figure 4, shows how users can explore geographical information data with a high number of instances by using a pre-filtering visualization feature based on the faceted browsing utility. 
