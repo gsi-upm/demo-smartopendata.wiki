@@ -22,7 +22,7 @@ For deploying the SSODMD, please  access to the following address:
 
 __________________________________________________________________________________________________________________
                                       
-    http:/$SERVER$/$directory_used_for_hosting_SSODMD_app$/index.html#/sparql/slovakiaPolygonsDemo
+     http:/$SERVER$/$directory_used_for_hosting_SSODMD_app$/index.html#/sparql/slovakiaPolygonsDemo
 _________________________________________________________________________________________________________________
 where: 
 
