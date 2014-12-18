@@ -17,3 +17,17 @@ ________________________________________________________________________________
 
 _________________________________________________________________________________________________________________
 
+Listing 1: Adding a new service on fuseki configuration
+
+Once the name service has been defined,  a set of definitions are required. Among those, to define features related to querying model and storing model.   Listing 2 shows an example  about attributes used for a service definition. This example is using default values.  
+
+________________________________________________________________________________________________
+                                      
+        <#service2> rdf:type fuseki:Service ;
+        fuseki:name                     "slovakia" 
+        fuseki:serviceQuery             "query" ;      
+        fuseki:serviceReadGraphStore    "get" ;                
+        fuseki:dataset                  <#slovakia> ; 
+
+_________________________________________________________________________________________________________________
+
