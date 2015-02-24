@@ -11,16 +11,16 @@ Create a file named smartopendatawidget.js in the {$path}/demo-smartopendata/d3 
 * Create  a section named general configuration by adding a description for  the type and  widget category. Next listing shows the values to be included.
 
 ________________________________________
-    Urlendpoint= "http://localhost:3030/sod/query" ;
-    Sparqlquery= " 
-    PREFIX drf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> 
-    PREFIX j.0: <http://inspire.jrc.ec.europa.eu/schemas/gn/3.0/>    
-    PREFIX j.1: <http://inspire.jrc.ec.europa.eu/schemas/ps/3.0/>    
-       ?res   j.3:hasGeometry ?fGeom . 
-       ?fGeom j.3:asWKT ?fWKT . 
-       ?res j.1:siteProtectionClassification ?spc  . 
-       ?res   j.1:LegalFoundationDate ?lfd .   
-       ?res j.1:LegalFoundationDocument ?lfdoc .  
-       ?res j.1:inspireId ?inspire . 
-       ?inspire j.2:namespace ?namespace ." ;        
+   // <#general configuration> 
+       var widgetName = 
+         {
+           // Widget name.
+              name: "SmartOpenData Widget",
+           // Widget description.
+              description: "Map widget for the smart open data",
+           // Path to the image of the widget.
+              img: "img/widgets/widgetMap.png",
+           // Type of the widget.
+              type: "openlayersMap",
+      
 ________________________________________
