@@ -8,3 +8,9 @@ ________________________________________
            %shell%>        cd demo-smartopendata-bundled-package/bin 
            %shell%>       ./allinone.sh --config ../allinonebundle.conf
 ________________________________________
+
+3.	To check if the SmartOpenData app was successfully deployed, access the URL listed below: 
+
+________________________________________
+           http:/localhost/index.html#/sparql/slovakiaPolygonsDemo
+________________________________________
