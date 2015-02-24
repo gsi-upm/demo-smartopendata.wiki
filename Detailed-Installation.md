@@ -49,9 +49,8 @@ ________________________________________
 
 ________________________________________
     Urlendpoint= "http://localhost:3030/sod/query" ;
-        Sparqlquery= 
-"
-PREFIX drf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> PREFIX j.0:     <http://inspire.jrc.ec.europa.eu/schemas/gn/3.0/>    PREFIX j.1: <http://inspire.jrc.ec.europa.eu/schemas/ps/3.0/>    PREFIX j.2:
+    Sparqlquery= " 
+    PREFIX drf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> PREFIX j.0:       <http://inspire.jrc.ec.europa.eu/schemas/gn/3.0/>    PREFIX j.1: <http://inspire.jrc.ec.europa.eu/schemas/ps/3.0/>    PREFIX j.2:
        ?res   j.3:hasGeometry ?fGeom . 
    	  ?fGeom j.3:asWKT ?fWKT . 
        ?res j.1:siteProtectionClassification ?spc  . 
