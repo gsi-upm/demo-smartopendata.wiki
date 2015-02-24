@@ -2,4 +2,25 @@ This section explains how to use and configure widget features on the SmartOpenD
 
 ### 1.	CONFIGURATING THE SEFARAD TOOL AND FUSEKI SERVER
 
-Configure the fuseki server, the SEFARAD tool and grunt utility by following the procedures explained in steps 2, 3 and 4 of section [_detailed installation_](https://github.com/gsi-upm/demo-smartopendata/wiki/Detailed-Installation).
+* Configure the fuseki server, the SEFARAD tool and grunt utility by following the procedures explained in steps 2, 3 and 4 of section [_detailed installation_](https://github.com/gsi-upm/demo-smartopendata/wiki/Detailed-Installation).
+
+### 2.	CREATING A MAP WIDGET
+
+Create a file named smartopendatawidget.js in the {$path}/demo-smartopendata/d3 directory and make the following changes:
+
+* Create  a section named general configuration by adding a description for  the type and  widget category. Next listing shows the values to be included.
+
+________________________________________
+   // <#general configuration> 
+       var widgetName = 
+         {
+           // Widget name.
+              name: "SmartOpenData Widget",
+           // Widget description.
+              description: "Map widget for the smart open data",
+           // Path to the image of the widget.
+              img: "img/widgets/widgetMap.png",
+           // Type of the widget.
+              type: "openlayersMap",
+          }       
+________________________________________
