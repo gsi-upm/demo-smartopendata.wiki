@@ -24,7 +24,7 @@ ________________________________________
 * Edit the configuration section by specifying the location of the RDF file to be included. A RDF file named sod.rdf is provided in the data folder of the SEFARAD package. Listing 19 shows the values to be included.
 
 ________________________________________
-              <#smartopendata>    rdf:type ja:RDFDataset ;
+        <#smartopendata>    rdf:type ja:RDFDataset ;
     rdfs:label "Smart Open Data" ;                                                   
     ja:defaultGraph 
       [ rdfs:label "Smart Open Data" ;                              
@@ -34,3 +34,4 @@ ________________________________________
       ] ;
 ________________________________________
 
+### 3.	SEFARAD CONFIGURATION
