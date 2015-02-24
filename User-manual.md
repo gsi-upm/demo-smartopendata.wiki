@@ -26,4 +26,4 @@ SEFARAD provides a  human-readable SPARQL editor for processing geo linked data 
 
 * Use the SPARQL editor located on top-center and click on it. Select a type of query from the combo box. 
 
-•	Next,  select the parameters to be included on the selected query. A table result is generated for showing the properties returned.  Next figure shows an example about an executed query by using the SPARQL editor.
+* Next,  select the parameters to be included on the selected query. A table result is generated for showing the properties returned.  Next figure shows an example about an executed query by using the SPARQL editor.
