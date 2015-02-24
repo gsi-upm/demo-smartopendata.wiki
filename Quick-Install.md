@@ -1,1 +1,5 @@
-d
+We provide a preconfigured package for the SmartOpenData project. This version includes a standalone and light-weight bundle package to publish geo-linked data. It is meant as a tool for rapid prototyping and deployment of a linked geo spatial data for the SmartOpenData project. Please follow the steps described below:
+
+1.	Download or clone the SmartOpenData master package from our github repository (https://github.com/gsi-upm/demo-smartopendata-bundled-package/) and uncompress it.
+
+2.	Run the install script by typing the commands listed below: 
