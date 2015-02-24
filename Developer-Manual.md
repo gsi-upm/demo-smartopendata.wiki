@@ -50,3 +50,34 @@ ________________________________________
         openlayersMap.paint(id);
 
 ________________________________________
+
+### 3.	CUSTOMIZING THE MAP WIDGET CONTENT
+
+* Include the functions for controlling the map widget by adding the core code inside the paint  method. Next listing shows a partial view of the values to be included. Please consider checking the github smartopendata wiki for more details. 
+
+________________________________________
+ map = new OpenLayers.Map(map_div.node(), {
+ // Resoluties (pixels per meter) van de zoomniveaus:
+ resolutions: [3440.64, 1720.32, 860.16, 430.08, 215.04, 107.52, 53.76, 26.88, 13.44, 6.72, 3.36, 1.68, 0.84, 0.42, 0.21],
+                //units: 'm',
+                controls: [
+                    new OpenLayers.Control.TouchNavigation({
+                        dragPanOptions: {
+                            enableKinetic: true
+                        }
+                    }),
+                    new OpenLayers.Control.MousePosition({
+                        prefix: '<a target="_blank" ' +
+                            'href="http://spatialreference.org/ref/epsg/4326/">' +
+                            'EPSG:4326</a> coordinates: ',
+                        separator: ' | ',
+                        numDigits: 2
+                    }),
+                    new OpenLayers.Control.PanZoom(),
+                    new OpenLayers.Control.Navigation()
+                    
+                ],
+                projection: new OpenLayers.Projection("EPSG:3857"),
+                displayProjection: new OpenLayers.Projection("EPSG:4326")       
+            });
+________________________________________
