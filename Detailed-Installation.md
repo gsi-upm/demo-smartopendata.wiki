@@ -13,3 +13,11 @@ Where: $pathfuseki corresponds to the fuseki directory of your system.
 
 * Edit the service section by adding a description for the linked data resource to be included. Listing 18 shows the values to be included.
 
+________________________________________
+           <#serviceName> rdf:type fuseki:Service ;
+        fuseki:name                     "SmartOpenData demo" 
+        fuseki:serviceQuery             "query" ;      
+        fuseki:serviceReadGraphStore    "get" ;                
+        fuseki:dataset                  <#smartopendata> ;
+________________________________________
+
