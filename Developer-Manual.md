@@ -24,3 +24,29 @@ ________________________________________
           type: "openlayersMap",
       }
 ________________________________________
+
+* Add a section for describing how the widget can be renderized. This section should describes how objects can detect and respond to changes. Next listing shows the values to be included.
+________________________________________
+  render: function (loc) {
+
+        if(loc != 'Left' && loc != 'Right') loc = 'Left';
+
+        var id = 'A' + Math.floor(Math.random() * 10001);
+        var configid = 'A' + Math.floor(Math.random() * 10001);
+        var field = openlayersMap.field || "";
+        var properties = {
+            "id": ko.observable(id),
+            "configid": ko.observable(configid),
+            "title": ko.observable(openlayersMap.name),
+            "type": ko.observable(openlayersMap.type),
+            "field": ko.observable(field),
+            "collapsed": ko.observable(false),
+            "showWidgetHelp": ko.observable(false),
+            "help": ko.observable(openlayersMap.help),
+            "showWidgetConfiguration": ko.observable(true)
+        };
+        vm.addNewWidget(properties, loc);
+        openlayersMap.paintConfig(configid);
+        openlayersMap.paint(id);
+     
+________________________________________
