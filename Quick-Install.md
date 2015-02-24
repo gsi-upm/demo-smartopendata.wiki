@@ -14,3 +14,6 @@ ________________________________________
 ________________________________________
            http:/localhost/index.html#/sparql/slovakiaPolygonsDemo
 ________________________________________
+
+Now, you should be on the webpage shown in the following picture.
+
