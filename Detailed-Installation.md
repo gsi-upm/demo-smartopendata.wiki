@@ -2,5 +2,6 @@ We also provide the source package for the SmartOpenData project. This version i
 
 ### 1.	DOWNLOAD THE SEFARAD PACKAGE
 * Download or clone the SEFARAD master package from our github repository (https://github.com/gsi-upm/demo-smartopendata/). Uncompress and move it to {$path}.
-              Where: $path corresponds to apache web directory. 
+             
+Where: $path corresponds to apache web directory. 
 
