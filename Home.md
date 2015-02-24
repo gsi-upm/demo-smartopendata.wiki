@@ -7,8 +7,11 @@ SmartOpenData demo is a Linked geospatial data visualization tool based on the [
 
 ## **Installation Instructions**
 
+## **Installation Instructions**
 https://github.com/gsi-upm/demo-smartopendata/wiki/Installation-and-deployment
 
+## **Installation Instructions**
+https://github.com/gsi-upm/demo-smartopendata/wiki/Installation-and-deployment
 
 ## **User Manual**
 
