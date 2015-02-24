@@ -75,3 +75,14 @@ ________________________________________
                 %shell%> grunt smartopendataapp 
 ________________________________________
 
+* To check if the SmartOpenData app was successfully deployed, access the URL listed below:  
+
+________________________________________
+           http:/$SERVER$/demosmartopendata/index.html#/sparql/slovakiaPolygonsDemo
+________________________________________
+
+Where: 
+        $SERVER$ corresponds the server in which you have installed the apache.
+        /demosmartopendata/ corresponds to apache web directory used for deploy the application.
+
+Now, you should be on the webpage shown on the next figure.
