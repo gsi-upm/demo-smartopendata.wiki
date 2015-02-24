@@ -43,6 +43,21 @@ Make the following changes to the mvvs.js file located in {$path}/demo-smartopen
 ________________________________________
         contextResource= "SmartOpenDataDemo" ;
         applicationName= "SmartOpenData" ;   
-
 ________________________________________
 
+* Edit the query-definition section by adding the SPARQL query and URLENDPOINT to be used. Listing 21 shows the values to be included. 
+
+________________________________________
+    Urlendpoint= "http://localhost:3030/sod/query" ;
+        Sparqlquery= 
+"
+PREFIX drf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> PREFIX j.0:     <http://inspire.jrc.ec.europa.eu/schemas/gn/3.0/>    PREFIX j.1: <http://inspire.jrc.ec.europa.eu/schemas/ps/3.0/>    PREFIX j.2:
+       ?res   j.3:hasGeometry ?fGeom . 
+   	  ?fGeom j.3:asWKT ?fWKT . 
+       ?res j.1:siteProtectionClassification ?spc  . 
+       ?res   j.1:LegalFoundationDate ?lfd .   
+       ?res j.1:LegalFoundationDocument ?lfdoc .  
+       ?res j.1:inspireId ?inspire . 
+       ?inspire j.2:namespace ?namespace .
+" ;        
+________________________________________
