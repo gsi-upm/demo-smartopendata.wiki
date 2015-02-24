@@ -13,7 +13,7 @@ This section explains how users can install, configure and deploy the SmartOpenD
 https://github.com/gsi-upm/demo-smartopendata/wiki/Quick-Install
 
 ### **Detailed Installation**
-https://github.com/gsi-upm/demo-smartopendata/wiki/Detailled-Installation
+https://github.com/gsi-upm/demo-smartopendata/wiki/Detailed-Installation
 
 ## **User Manual**
 
