@@ -5,5 +5,5 @@ We also provide the source package for the SmartOpenData project. This version i
              
 Where: $path corresponds to apache web directory. 
 
-	1. 1. 1. 1. 1. ### FUSEKI CONFIGURATION
+### 2. FUSEKI CONFIGURATION
 •	Make the following changes to the config.ttl file located in {$pathfuseki}  
