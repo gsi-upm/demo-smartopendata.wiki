@@ -59,8 +59,7 @@ ________________________________________
        ?res   j.1:LegalFoundationDate ?lfd .   
        ?res j.1:LegalFoundationDocument ?lfdoc .  
        ?res j.1:inspireId ?inspire . 
-       ?inspire j.2:namespace ?namespace .
-" ;        
+       ?inspire j.2:namespace ?namespace ." ;        
 ________________________________________
 
 ### 4.	GRUNT CONFIGURATION
