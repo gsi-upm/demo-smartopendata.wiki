@@ -11,18 +11,19 @@ Create a file named smartopendatawidget.js in the {$path}/demo-smartopendata/d3 
 * Create  a section named general configuration by adding a description for  the type and  widget category. Next listing shows the values to be included.
 
 ________________________________________
-// <#general configuration> 
-    var widgetName = 
-     {
-       // Widget name.
-          name: "SmartOpenData Widget",
-       // Widget description.
-          description: "Map widget for the smart open data",
-       // Path to the image of the widget.
-          img: "img/widgets/widgetMap.png",
-       // Type of the widget.
-          type: "openlayersMap",
-      }
+                 // <#general configuration> 
+       var widgetName = 
+         {
+           // Widget name.
+              name: "SmartOpenData Widget",
+           // Widget description.
+              description: "Map widget for the smart open data",
+           // Path to the image of the widget.
+              img: "img/widgets/widgetMap.png",
+           // Type of the widget.
+              type: "openlayersMap",
+          }       
+
 ________________________________________
 
 * Add a section for describing how the widget can be renderized. This section should describes how objects can detect and respond to changes. Next listing shows the values to be included.
