@@ -1,7 +1,7 @@
 We also provide the source package for the SmartOpenData project. This version includes the SmartOpenData code application as well as its libraries. Before following this guide, make sure you meet the requirements listed in table 15. This document should not describe the installation and configuration process of each of them. However, a list of links is provided for explaining how users can install and configure them.
 
-### 1.  DOWNLOAD THE SEFARAD PACKAGE
-* Download or clone the SEFARAD master package from our github repository (https://github.com/gsi-upm/demo-smartopendata/). Uncompress and move it to {$path}.
+### 1.  DOWNLOAD THE SmartOpenData PACKAGE
+* Download or clone the SmartOpenData master package from our github repository (https://github.com/gsi-upm/demo-smartopendata/). Uncompress and move it to {$path}.
              
 Where: $path corresponds to apache web directory. 
 
@@ -21,7 +21,7 @@ ________________________________________
         fuseki:dataset                  <#smartopendata> ;
 ________________________________________
 
-* Edit the configuration section by specifying the location of the RDF file to be included. A RDF file named sod.rdf is provided in the data folder of the SEFARAD package. Listing 19 shows the values to be included.
+* Edit the configuration section by specifying the location of the RDF file to be included. A RDF file named sod.rdf is provided in the data folder of the SmartOpenData package. Listing 19 shows the values to be included.
 
 ________________________________________
         <#smartopendata>    rdf:type ja:RDFDataset ;
@@ -34,4 +34,15 @@ ________________________________________
       ] ;
 ________________________________________
 
-### 3.	SEFARAD CONFIGURATION
+### 3.	SMARTOPENDATA CONFIGURATION
+
+Make the following changes to the mvvs.js file located in {$path}/demo-smartopendata/js
+
+* Edit the application-context section by adding a description for the application to be deployed. Listing 20 shows the values to be included.
+
+________________________________________
+        contextResource= "SmartOpenDataDemo" ;
+        applicationName= "SmartOpenData" ;   
+
+________________________________________
+
