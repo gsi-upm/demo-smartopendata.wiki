@@ -3,3 +3,8 @@ We provide a preconfigured package for the SmartOpenData project. This version i
 1.	Download or clone the SmartOpenData master package from our github repository (https://github.com/gsi-upm/demo-smartopendata-bundled-package/) and uncompress it.
 
 2.	Run the install script by typing the commands listed below: 
+
+________________________________________
+           %shell%>        cd demo-smartopendata-bundled-package/bin 
+           %shell%>       ./allinone.sh --config ../allinonebundle.conf
+________________________________________
