@@ -11,7 +11,7 @@ Create a file named smartopendatawidget.js in the {$path}/demo-smartopendata/d3 
 * Create  a section named general configuration by adding a description for  the type and  widget category. Next listing shows the values to be included.
 
 ________________________________________
-                 // <#general configuration> 
+       // <#general configuration> 
        var widgetName = 
          {
            // Widget name.
@@ -23,12 +23,11 @@ ________________________________________
            // Type of the widget.
               type: "openlayersMap",
           }       
-
 ________________________________________
 
 * Add a section for describing how the widget can be renderized. This section should describes how objects can detect and respond to changes. Next listing shows the values to be included.
 ________________________________________
-    render: function (loc) {
+     render: function (loc) {
 
         if(loc != 'Left' && loc != 'Right') loc = 'Left';
 
