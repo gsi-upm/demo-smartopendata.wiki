@@ -11,6 +11,7 @@ The necessary packages to install this demo are:
 * php5-mongo 
 * php-pear 
 * php5-dev
+
 After installing them (with `apt-ger install`), run `pecl install mongo` and then add the `mongo.so` extension to the proper `php.ini`. For example, if you are using Apache, run
 ```
 echo "extension=mongo.so" >> /etc/php5/apache2/php.ini
