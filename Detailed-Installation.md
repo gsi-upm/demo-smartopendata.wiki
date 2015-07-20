@@ -1,11 +1,28 @@
 We also provide the source package for the SmartOpenData project. This version includes the SmartOpenData code application as well as its libraries. Before following this guide, make sure you meet the requirements listed in the next table. This document should not describe the installation and configuration process of each of them. However, a list of links is provided for explaining how users can install and configure them.
 
-### 1.  DOWNLOAD THE SmartOpenData PACKAGE
+### 1. INSTALL PACKAGES
+The necessary packages to install this demo are:
+* apache2
+* default-jre
+* default-jdk
+* mongodb
+* php5
+* libapache2-mod-php5 
+* php5-mongo 
+* php-pear 
+* php5-dev
+After installing them (with `apt-ger install`), run `pecl install mongo` and then add the `mongo.so` extension to the proper `php.ini`. For example, if you are using Apache, run
+```
+echo "extension=mongo.so" >> /etc/php5/apache2/php.ini
+```
+
+
+### 2.  DOWNLOAD THE SmartOpenData PACKAGE
 * Download or clone the SmartOpenData master package from our github repository (https://github.com/gsi-upm/demo-smartopendata/). Uncompress and move it to {$path}.
              
 Where: $path corresponds to apache web directory. 
 
-### 2. FUSEKI CONFIGURATION
+### 3. FUSEKI CONFIGURATION
 
 Make the following changes to the config.ttl file located in {$pathfuseki}  
 
@@ -34,7 +51,7 @@ ________________________________________
       ] ;
 ________________________________________
 
-### 3.	SMARTOPENDATA CONFIGURATION
+### 4.	SMARTOPENDATA CONFIGURATION
 
 Make the following changes to the mvvs.js file located in {$path}/demo-smartopendata/js
 
@@ -62,7 +79,7 @@ ________________________________________
        ?inspire j.2:namespace ?namespace ." ;        
 ________________________________________
 
-### 4.	GRUNT CONFIGURATION
+### 5.	GRUNT CONFIGURATION
 
 * Move the grunt.js file  located in {$path}/grunt directory to {$pathgrunt}.
 
@@ -75,7 +92,7 @@ ________________________________________
                 %shell%> grunt smartopendataapp 
 ________________________________________
 
-### 5. RUN FUSEKI
+### 6. RUN FUSEKI
 
 To run fuseki, place the `fuseki` folder into a proper system path (for example, in `/opt`). To run easily a Fuseki server, run 
 ```
