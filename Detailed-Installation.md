@@ -1,6 +1,11 @@
 We also provide the source package for the SmartOpenData project. This version includes the SmartOpenData code application as well as its libraries. Before following this guide, make sure you meet the requirements listed in the next table. This document should not describe the installation and configuration process of each of them. However, a list of links is provided for explaining how users can install and configure them.
 
 ### 1. INSTALL PACKAGES
+***
+**Important:** It is not required to install MongoDB to run this software. The MongoDB utilities are only for administration of the app, that does not affect its normal behaviour.
+***
+
+
 The necessary packages to install this demo are:
 * apache2
 * default-jre
