@@ -75,6 +75,15 @@ ________________________________________
                 %shell%> grunt smartopendataapp 
 ________________________________________
 
+### 5. RUN FUSEKI
+
+To run fuseki, place the `fuseki` folder into a proper system path (for example, in `/opt`). To run easily a Fuseki server, run 
+```
+java -jar fuseki-server.jar --update --config=config.ttl /geo
+```
+Where `config.ttl` is the configuration file or assembler file and `/geo` is the name of the datapath. With this, Fuseki should be running in port 3030. For more information related to configuring or running a Fuseki server, see the [official manual](http://jena.apache.org/documentation/serving_data/).
+
+
 * To check if the SmartOpenData app was successfully deployed, access the URL listed below:  
 
 ________________________________________
