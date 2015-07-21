@@ -29,7 +29,9 @@ echo "extension=mongo.so" >> /etc/php5/apache2/php.ini
 Where: $path corresponds to apache web directory. 
 
 ### 3. FUSEKI CONFIGURATION
-
+***
+Note: The fuseki configuration official documentation can be found in [here](http://jena.apache.org/documentation/serving_data/). Note that the Fuseki v1 is being used in this project.
+***
 Make the following changes to the config.ttl file located in {$pathfuseki}  
 
 Where: $pathfuseki corresponds to the fuseki directory of your system.
