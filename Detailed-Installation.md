@@ -27,7 +27,7 @@ echo "extension=mongo.so" >> /etc/php5/apache2/php.ini
 * Download or clone the SmartOpenData master package from our github repository (https://github.com/gsi-upm/demo-smartopendata/). Uncompress and move it to {$path}.
 
 ***
-Also, you can download a zip file in which all the necessary files are enclosed in [here](https://lab.gsi.dit.upm.es/SmartOpenDataDemoBundle/demo-smartopendata-bundled-package.zip).
+Also, you can download a zip file in which all the necessary files are enclosed in [here](http://lab.gsi.dit.upm.es/SmartOpenDataDemoBundle/demo-smartopendata-bundled-package.zip).
 ***
              
 Where: $path corresponds to apache web directory. 
