@@ -1,4 +1,4 @@
-We also provide the source package for the SmartOpenData project. This version includes the SmartOpenData code application as well as its libraries. Before following this guide, make sure you meet the requirements listed in the next table. This document should not describe the installation and configuration process of each of them. However, a list of links is provided for explaining how users can install and configure them.
+In this repository, we provide the source package for the SmartOpenData project. This version includes the SmartOpenData code application as well as its libraries. Before following this guide, make sure you meet the requirements listed next. This document should not describe the installation and configuration process of each of them. However, a list of links is provided for explaining how users can install and configure them.
 
 ### 1. INSTALL PACKAGES
 ***
@@ -10,18 +10,19 @@ The necessary packages to install this demo are:
 * apache2
 * default-jre
 * default-jdk
-* mongodb
+* mongodb (optional)
 * php5
 * libapache2-mod-php5 
-* php5-mongo 
+* php5-mongo (optional)
 * php-pear 
 * php5-dev
 
-After installing them (with `apt-ger install`), run `pecl install mongo` and then add the `mongo.so` extension to the proper `php.ini`. For example, if you are using Apache, run
+***
+Optional: After installing them (with `apt-ger install`), run `pecl install mongo` and then add the `mongo.so` extension to the proper `php.ini`. For example, if you are using Apache, run
 ```
 echo "extension=mongo.so" >> /etc/php5/apache2/php.ini
 ```
-
+***
 
 ### 2.  DOWNLOAD THE SmartOpenData PACKAGE
 * Download or clone the SmartOpenData master package from our github repository (https://github.com/gsi-upm/demo-smartopendata/). Uncompress and move it to {$path}.
