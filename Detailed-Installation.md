@@ -11,9 +11,10 @@ The necessary packages to install this demo are:
 * php-pear 
 * php5-dev
 
+Using the `apt-get install` utility is recommended.
 
 ### 2.  DOWNLOAD THE SmartOpenData PACKAGE
-* Download or clone the SmartOpenData master package from our github repository (https://github.com/gsi-upm/demo-smartopendata/). Uncompress and move it to `$path`. Where`$path` corresponds to the Apache web directory. Note that once uncompressed, there will be two directories. Move the fuseki dir to another directory in your system (do not place it in the Apache's directories). 
+* Download or clone the SmartOpenData master package from our github repository (https://github.com/gsi-upm/demo-smartopendata/). Move it to `$path`, where`$path` corresponds to the Apache web directory. Note that once uncompressed, there will be two directories. Move the fuseki dir to another directory in your system (do not place it in the Apache's directories). 
 
 ### 3. FUSEKI CONFIGURATION
 ***
@@ -28,8 +29,9 @@ In previous versions it was necessary to edit the `config.ttl` file in order to 
 For a proper functioning of your system, a configuration variable must be changed in order to select a fuseki endpoint. In the `mvvm.js` file, in `smartopendata/js`, the line 13 is as follows:
 
 ```
-var fuseki_endpoint  =  "http://demos.gsi.dit.upm.es/fuseki/slovakia/query?query=";
+var fuseki_endpoint  =  "http://$FUSEKI_SERVER$/slovakia/query?query=";
 ```
+where `$FUSEKI_SERVER$` is the route to the server in which fuseki is installed.
 
 Change the endpoint URL according to your fuseki installation. Keep in mind that the `slovakia/query?query=` must be present in order to address the correct data in fuseki.
 
@@ -61,7 +63,7 @@ ________________________________________
 ________________________________________
 
 Where: 
-        $SERVER$ corresponds the server in which you have installed the apache server.
+        `$SERVER$` corresponds the server in which you have installed the apache server.
         /smartopendata/ corresponds to apache web directory used for deploy the application.
 
 ### 7. CONFIGURE APACHE (OPTIONAL)
@@ -71,4 +73,4 @@ In order to compress the URL of the service, it is possible to add a sentence in
 RedirectMatch ^/smartopendata?/$ http://$SERVER$/smartopendata/index.html#/sparql/slovakiaPolygonsDemo
 
 ```
-changing $SERVER$ for the corresponding value.
+changing `$SERVER$` for the corresponding value.
