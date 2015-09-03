@@ -7,20 +7,17 @@ SmartOpenData demo is a Linked geospatial data visualization tool based on the [
 
 ## **Installation Instructions**
 
-This section explains how users can install, configure and deploy the SmartOpenData demo. Two options are currently available; quick install and detailed installation. 
-
-### **Quick Install**
-https://github.com/gsi-upm/demo-smartopendata/wiki/Quick-Install
-
-### **Detailed Installation**
-https://github.com/gsi-upm/demo-smartopendata/wiki/Detailed-Installation
+This section explains how users can install, configure and deploy the SmartOpenData demo. The instructions to do so are detailed in [this page](https://github.com/gsi-upm/demo-smartopendata/wiki/Detailed-Installation).
 
 ## **User Manual**
 
-https://github.com/gsi-upm/demo-smartopendata/wiki/User-manual
+Instructions explaining how to take advantage of this tool in the [manual page](https://github.com/gsi-upm/demo-smartopendata/wiki/User-manual).
 
 ## **Developer Guide**
 
-https://github.com/gsi-upm/demo-smartopendata/wiki/Developer-guide
+The developer guide is in [this page](https://github.com/gsi-upm/demo-smartopendata/wiki/Developer-guide).
+
+
+***
 
 For more information contact us through: http://gsi.dit.upm.es
