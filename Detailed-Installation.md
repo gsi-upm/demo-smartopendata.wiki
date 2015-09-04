@@ -14,7 +14,7 @@ The necessary packages to install this demo are:
 Using the `apt-get install` utility is recommended.
 
 ### 2.  DOWNLOAD THE SmartOpenData PACKAGE
-* Download or clone the SmartOpenData master package from our github repository (https://github.com/gsi-upm/demo-smartopendata/). Move it to `$path`, where`$path` corresponds to the Apache web directory. Note that once uncompressed, there will be two directories. Move the fuseki dir to another directory in your system (do not place it in the Apache's directories). 
+* Download or clone the SmartOpenData master package from our github repository (https://github.com/gsi-upm/demo-smartopendata/). Move it to `$path`, where`$path` corresponds to the Apache web directory (by default, this path is `/var/www/html`). Note that once uncompressed, there will be two directories. Move the fuseki dir to another directory (ex. in `/etc` or `/opt`) in your system: do not place it in the Apache's directories. 
 
 ### 3. FUSEKI CONFIGURATION
 ***
@@ -24,19 +24,7 @@ As the fuseki configuration is in this repository, no extra configuration is nee
 
 In previous versions it was necessary to edit the `config.ttl` file in order to tune fuseki in each system. In the current version, fuseki **can run without editing this file**.
 
-### 4.	SMARTOPENDATA CONFIGURATION
-
-For a proper functioning of your system, a configuration variable must be changed in order to select a fuseki endpoint. In the `mvvm.js` file, in `smartopendata/js`, the line 13 is as follows:
-
-```
-var fuseki_endpoint  =  "http://$FUSEKI_SERVER$/slovakia/query?query=";
-```
-where `$FUSEKI_SERVER$` is the route to the server in which fuseki is installed.
-
-Change the endpoint URL according to your fuseki installation. Keep in mind that the `slovakia/query?query=` must be present in order to address the correct data in fuseki.
-
-
-### 5. RUN FUSEKI
+### 4. RUN FUSEKI
 
 To run fuseki, place the `fuseki` folder into a proper system path (for example, in `/opt`). To run easily a Fuseki server, run 
 ```
@@ -51,6 +39,20 @@ Where `config.ttl` is the configuration file or assembler file and `/geo` is the
 java -Xmx2048m -jar fuseki-server.jar --update --config=config.ttl /geo
 ```
 ---
+
+
+### 5.	SMARTOPENDATA CONFIGURATION
+
+For a proper functioning of your system, a configuration variable must be changed in order to select a fuseki endpoint. In the `mvvm.js` file, in `smartopendata/js`, the line 13 is as follows:
+
+```
+var fuseki_endpoint  =  "http://$FUSEKI_SERVER$/slovakia/query?query=";
+```
+where `$FUSEKI_SERVER$` is the route to the server in which fuseki is installed.
+
+Change the endpoint URL according to your fuseki installation. Keep in mind that the `slovakia/query?query=` must be present in order to address the correct data in fuseki.
+
+
 
 
 
@@ -68,7 +70,7 @@ Where:
 
 ### 7. CONFIGURE APACHE (OPTIONAL)
 
-In order to compress the URL of the service, it is possible to add a sentence in the apache configuration (by default located in `/etc/apache2/sites-availabkle/000-default.conf`) that compresses the `smartopendata/index.html#/sparql/slovakiaPolygonsDemo` route into something more compact. To do this, you can write this:
+In order to compress the URL of the service, it is possible to add a sentence in the apache configuration (by default located in `/etc/apache2/sites-available/000-default.conf`) that compresses the `smartopendata/index.html#/sparql/slovakiaPolygonsDemo` route into something more compact. To do this, you can write this:
 ```
 RedirectMatch ^/smartopendata?/$ http://$SERVER$/smartopendata/index.html#/sparql/slovakiaPolygonsDemo
 
