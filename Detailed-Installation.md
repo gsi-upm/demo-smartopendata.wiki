@@ -41,7 +41,7 @@ java -Xmx2048m -jar fuseki-server.jar --update --config=config.ttl /geo
 ---
 
 
-### 5.	SMARTOPENDATA CONFIGURATION
+### 5.	SmartOpenData CONFIGURATION
 
 For a proper functioning of your system, a configuration variable must be changed in order to select a fuseki endpoint. In the `mvvm.js` file, in `smartopendata/js`, the line 13 is as follows:
 
