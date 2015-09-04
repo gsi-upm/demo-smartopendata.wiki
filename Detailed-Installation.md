@@ -14,7 +14,7 @@ The necessary packages to install this demo are:
 Using the `apt-get install` utility is recommended.
 
 ### 2.  DOWNLOAD THE SmartOpenData PACKAGE
-* Download or clone the SmartOpenData master package from our github repository (https://github.com/gsi-upm/demo-smartopendata/). Move it to `$path`, where`$path` corresponds to the Apache web directory (by default, this path is `/var/www/html`). Note that once uncompressed, there will be two directories. Move the fuseki dir to another directory (ex. in `/etc` or `/opt`) in your system: do not place it in the Apache's directories. 
+Download or clone the SmartOpenData master package from our github repository (https://github.com/gsi-upm/demo-smartopendata/). Move it to `$path`, where`$path` corresponds to the Apache web directory (by default, this path is `/var/www/html`). Note that once uncompressed, there will be two directories. Move the fuseki dir to another directory (ex. in `/etc` or `/opt`) in your system: do not place it in the Apache's directories. 
 
 ### 3. FUSEKI CONFIGURATION
 ***
